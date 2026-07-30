@@ -3,7 +3,7 @@ import './globals.css';
 
 export const metadata: Metadata = {
   title: 'TMT Turbo Motor Teknolojileri | Yüksek Performanslı Turbojet Çözümleri',
-  description: 'TMT Turbo Motor Teknolojileri; savunma sanayii, enerji çözümleri ve uzay sistemleri için yenilikçi turbojet motorları ve ileri Ar-Ge altyapısı sunar.',
+  description: 'TMT Turbo Motor Teknolojileri; savunma sanayi, enerji çözümleri ve uzay sistemleri için yenilikçi turbojet motorları ve ileri Ar-Ge altyapısı sunar.',
   keywords: ['TMT Power', 'Turbo Motor', 'Turbojet Motor', 'Savunma Sanayii', 'Gaz Türbinli Jeneratör', 'Turbopompa', 'Ar-Ge'],
   authors: [{ name: 'TMT Turbo Motor Teknolojileri' }],
   verification: {
