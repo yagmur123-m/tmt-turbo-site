@@ -7,7 +7,7 @@ export const metadata: Metadata = {
   keywords: ['TMT Power', 'Turbo Motor', 'Turbojet Motor', 'Savunma Sanayii', 'Gaz Türbinli Jeneratör', 'Turbopompa', 'Ar-Ge'],
   authors: [{ name: 'TMT Turbo Motor Teknolojileri' }],
   verification: {
-    google: 'TgGDJ_ZOMcAO_TZ4n4qEccDh_Ew9zpSkL7uYSJZ0xGY',
+    google: 'GLEtn0QDIivBp_4vSRoOOfpE97IhZie5wYONP_z30xY',
   },
   openGraph: {
     title: 'TMT Turbo Motor Teknolojileri',
